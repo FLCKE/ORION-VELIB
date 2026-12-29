@@ -54,6 +54,7 @@ python3 ml/audit_velib.py reproduce                      # reproductibilité
 # V2 : vélos disponibles à H+1
 python3 ml/build_dataset_v2.py data ml/velib_dataset_v2.csv 200
 python3 ml/train_velib_v2.py ml/velib_dataset_v2.csv [taux] [quadratique|absolue]
+python3 ml/audit_velib_v2.py audit|reproduce|incident|restore
 ```
 
 ## Démarrage
@@ -73,6 +74,7 @@ Interface Airflow : http://localhost:8080. Connexion à l'entrepôt : `AIRFLOW_C
 | TP4A | premier modèle dans AWS CloudShell, expériences A à D | `docs/tp4a/` |
 | TP4B | audit, reproductibilité, incident contrôlé, restauration | `docs/tp4b/` |
 | TP4A V2 | vélos disponibles à H+1, 6 baselines, analyse métier, règles Vélib' | `docs/tp4a_v2/` |
+| TP4B V2 | audit, reproductibilité, 6 incidents, cas légitime, restauration du modèle V2 | `docs/tp4b_v2/` |
 
 Contrainte : aucune dépense cloud réelle. Les TP4A et TP4B ont été exécutés dans AWS CloudShell,
 sans ressource créée.
